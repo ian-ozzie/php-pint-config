@@ -1,0 +1,16 @@
+{
+    "name": "ian-ozzie/pint-config",
+    "description": "My Pint configuration.",
+    "minimum-stability": "stable",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Ian Oswald",
+            "email": "ian@ozzie.id.au"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "laravel/pint": "^1.0"
+    }
+}

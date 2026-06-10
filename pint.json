@@ -9,6 +9,7 @@
     "logical_operators": true,
     "modernize_strpos": true,
     "modernize_types_casting": true,
+    "new_with_parentheses": true,
     "no_empty_comment": true,
     "phpdoc_align": true,
     "self_accessor": true,
